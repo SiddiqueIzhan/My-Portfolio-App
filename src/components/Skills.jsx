@@ -26,6 +26,13 @@ const certifications = [
       "Certificate of completion for the Anthropic Claude 101 course.",
     file: "/Antropic Claude 101 Certificate.pdf",
   },
+  {
+    issuer: "Anthropic",
+    title: "Claude Code 101",
+    description:
+      "Certificate of completion for the Anthropic Claude Code 101 course.",
+    file: "/Anthropic Claude Code 101 Certificate.pdf",
+  },
 ];
 
 export default function Skills() {
@@ -49,19 +56,19 @@ export default function Skills() {
         ))}
       </div>
 
-      <div className="mt-10 grid gap-7 md:grid-cols-2">
+      <div className="mt-10 grid gap-7 md:grid-cols-3">
         {certifications.map(({ issuer, title, description, file }) => (
           <article
             className="overflow-hidden rounded-[18px] border border-cream/10 bg-surface transition hover:-translate-y-1 hover:border-accent/50"
             key={title}
           >
-            <div className="aspect-[16/7]">
+            {/* <div className="no-scrollbar">
               <iframe
-                className="pointer-events-none h-full w-full border-0"
-                src={`${file}#toolbar=0&navpanes=0&scrollbar=0`}
+                className="pointer-events-none h-full w-full border-0 "
+                src={`${file}#toolbar=0&navpanes=0&scrollbar=10`}
                 title={`${issuer} ${title} certificate preview`}
               />
-            </div>
+            </div> */}
             <div className="p-[22px] pb-[26px]">
               <span className="text-xs font-bold uppercase tracking-[.06em] text-accent">
                 {issuer}
