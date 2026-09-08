@@ -14,7 +14,7 @@ const jobs = [
   [
     "💼",
     "Software Development Engineer",
-    "Chingari · Jun 2023 – May 2025 · Bengaluru, KA",
+    "Chingari · Sept 2023 – Feb 2025 · Bengaluru, KA",
   ],
 ];
 function Timeline({ title, items }) {
