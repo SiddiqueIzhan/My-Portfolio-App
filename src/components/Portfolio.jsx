@@ -40,6 +40,14 @@ const projects = [
     "/project image 3.png",
     "https://dice-game-app1.netlify.app/",
   ],
+  [
+    "Full Stack",
+    "Sales and Inventory Management",
+    "Web application for small businesses to manage products, customers, sales orders, inventory and order approval",
+    ["React", "FastAPI", "SQL"],
+    "/sales-and-inventory-app-img.png",
+    "https://sales-and-inventory-app.vercel.app/",
+  ],
 ];
 export default function Portfolio() {
   return (
